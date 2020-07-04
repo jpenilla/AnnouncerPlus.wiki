@@ -1,4 +1,3 @@
-# Message Syntax
 > [MiniMessage](https://github.com/KyoriPowered/adventure-text-minimessage) is used to parse messages. Documentation on how to format messages can be found [here](https://github.com/KyoriPowered/adventure-docs/blob/feature/minimessage/source/minimessage.rst#format)
 ## Additional Syntax
 > In addition to the MiniMessage syntax, AnnouncerPlus has it's own syntax.
