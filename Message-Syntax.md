@@ -11,3 +11,8 @@ placeholders:
 ```
 * And are used like so:
 ```{myPlaceholder} Welcome to the server<yellow>!```
+### [Prisma](https://www.spigotmc.org/resources/prisma.80713/) Support
+* If Prisma is installed, custom color codes can be used like so:
+```<color:&?>Color ? Text! <color:&x>Color x Text!</color:&x> Color ? Text!```
+![Prisma Example](https://i.imgur.com/PAXAKHN.png)
+* For info on how to set custom color codes with Prisma refer to the info on their Spigot Resource page [here](https://www.spigotmc.org/resources/prisma.80713/)
