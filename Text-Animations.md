@@ -21,8 +21,10 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
 * Syntax/Usage: ``{animate:flash:text...:ticks}`` (ticks optional)
   * Ex:
     * ``{animate:flash:H:He:Hel:Hell:Hello:Hello!:Hello!!}``
+      * ![result image flashing text](https://i.imgur.com/rP3IOkK.gif)
     * ``{animate:flash:-:--:---:----:-----:40}``
     * ``<{animate:flash:#FFFD00:green:blue:20}>Color Flashing Text!</{animate:flash:#FFFD00:green:blue:20}> White Text!``
+      * ![result image flashing colors](https://i.imgur.com/nWrKkzi.gif)
 
 #### Pulsing Text Color
 * This is used to pulse the color of text, calculating the in-between colors for a smooth transition. The ticks provided is the time it takes to transition colors. If tick speed is not provided, it will default to 10.
@@ -31,6 +33,7 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
   * Ex:
     * ``<{animate:pulse:red:white:blue:20}>Color Pulse Text!``
     * ``<{animate:pulse:red:white}>Test</{animate:pulse:red:white}><{animate:pulse:white:red}>Inverted Test``
+      * ![result image pulsing color text](https://i.ibb.co/SxhBmGt/color-pulse.gif)
     * ``<gradient:white:{animate:pulse:#FF1A00:green}>|||||||||||||||||||||||||||``
 
 #### Scrolling Gradient
@@ -40,4 +43,5 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
   * Ex:
     * ``<gradient:green:blue:green:{animate:scroll}>|||||||||||||||||||||||||||||||||||||||||``
     * ``<gradient:white:red:{animate:scroll:0.01}>|||||||||||||||||||||||||||||||||||||||||``
-    * ``<gradient:#BBFF00:yellow:{animate:scroll:0.2}>|||||||||||||||||||||||||||||||||||||||||``
+    * ``<gradient:red:yellow:{animate:scroll:0.05}>|||||||||||||||||||||||||||||||||||||||||``
+      * ![result image scrolling gradient](https://i.ibb.co/gSLDGZM/gradient-scroll.gif)
