@@ -10,7 +10,7 @@
 * Custom Placeholders may be set in main.conf, example:
 ```
 custom-placeholders {
-    myPlaceholder="<green>[<rainbow>MyServer]<reset>"
+    myPlaceholder="[<rainbow>MyServer</rainbow>]"
     nick="%essentials_nickname%"
 }
 ```
