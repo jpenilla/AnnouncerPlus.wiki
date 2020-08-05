@@ -1,4 +1,4 @@
-> [MiniMessage](https://github.com/KyoriPowered/adventure-text-minimessage) is used to parse messages. Documentation on how to format messages can be found [here](https://adventure.docs.kyori.net/minimessage.html#format)
+> [MiniMessage](https://github.com/KyoriPowered/adventure-text-minimessage) is used to parse messages. Documentation on how to format messages can be found [here](https://docs.adventure.kyori.net/minimessage.html#format)
 ## Additional Syntax
 > In addition to the MiniMessage syntax, AnnouncerPlus has it's own syntax.
 ### Centering Text
