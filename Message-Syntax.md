@@ -7,10 +7,12 @@
 ![Example Centered Text](https://i.imgur.com/4Fil3yZ.png)
 ### Placeholders
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders can be used normally, i.e. ```<rainbow>%player_name%</rainbow>```
-* Custom Placeholders may be set in config.yml, example:
-```yaml
-placeholders:
-  myPlaceholder: "<green>[<rainbow>MyServer]<reset>"
+* Custom Placeholders may be set in main.conf, example:
+```
+custom-placeholders {
+    myPlaceholder="<green>[<rainbow>MyServer]<reset>"
+    nick="%essentials_nickname%"
+}
 ```
 * And are used like so:
 ```{myPlaceholder} Welcome to the server<yellow>!```
