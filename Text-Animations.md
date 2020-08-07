@@ -19,7 +19,7 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
 
 ***
 
-#### Flashing Text
+### Flashing Text
 * This animation will cycle through the given texts, with an interval of the amount of ticks provided. If tick speed is not provided, it will default to 10.
 * Syntax/Usage: ``{animate:flash:text...:ticks}`` (ticks optional)
   * Ex:
@@ -29,7 +29,7 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
     * ``<{animate:flash:#FFFD00:green:blue:20}>Color Flashing Text!</{animate:flash:#FFFD00:green:blue:20}> White Text!``
       * ![result image flashing colors](https://i.imgur.com/nWrKkzi.gif)
 
-#### Pulsing Text Color
+### Pulsing Text Color
 * This is used to pulse the color of text, calculating the in-between colors for a smooth transition. The ticks provided is the time it takes to transition colors. If tick speed is not provided, it will default to 10.
 * Syntax/Usage: ``{animate:pulse:colors...:ticks}`` (ticks optional)
   * Meant for use inside of MiniMessage color/gradient tags, i.e. to replace ``color`` in ``<color>`` with an animation
@@ -39,7 +39,7 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
       * ![result image pulsing color text](https://i.ibb.co/SxhBmGt/color-pulse.gif)
     * ``<gradient:white:{animate:pulse:#FF1A00:green}>|||||||||||||||||||||||||||``
 
-#### Scrolling Gradient
+### Scrolling Gradient
 * This animation can be used to give gradients an infinite scrolling effect. The value provided is the percent to increment the gradient forwards each tick. If no increment value is provided, 0.1 (10%) will be used. Acceptable increment values are 0.00-1.00, with 0.00 being not moving, and 1.00 being maximum speed. (values close to 1.00 will probably be too fast to be useful)
 * Syntax/Usage: ``{animate:scroll:increment}`` (increment optional)
   * Meant for use inside of MiniMessage gradient tags as the phase, i.e. ``phase`` in ``<gradient:colors...:phase>``
@@ -49,21 +49,21 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
     * ``<gradient:red:yellow:{animate:scroll:0.05}>|||||||||||||||||||||||||||||||||||||||||``
       * ![result image scrolling gradient](https://i.ibb.co/gSLDGZM/gradient-scroll.gif)
 
-#### Scrolling Text
+### Scrolling Text
 * This animation will take a long text and scroll through it with a defined "window" size, which is the amount of characters showed from the text at a time. It also takes an optional ticks value for the animation speed, defaulting to 4.
 * Syntax/Usage: ``{animate:scrolltext:Text to scroll:windowSize:ticks}`` (ticks optional)
   * Ex:
     * ``<blue>-| <white>{animate:scrolltext:Hello there this is some very long text being displayed in a scrolling window!! =):20:2}</white> |-``
       * ![result image scrolling text](https://i.ibb.co/sP63ZdF/scrolltext.gif)
 
-#### Typing Text
+### Typing Text
 * This animation will take text and type it out letter by letter. There is an optional ticks value which sets the delay between each letter, defaulting to 6.
 * Syntax/Usage: ``{animate:type:Text to type:ticks}`` (ticks optional)
   * Ex:
     * ``{animate:type:This is a test... typing...:6}``
       * ![result image typing text](https://i.ibb.co/dDDbwmK/typing.gif)
 
-#### Random Text Color
+### Random Text Color
 * This animation will create a [Flashing Text](#flashing-text) or [Pulsing Text Color](#pulsing-text-color) animation with randomized colors. If tick speed is not provided it will default to 10.
 * Syntax/Usage: ``{animate:randomcolor:flash/pulse:ticks}`` (ticks optional)
   * Ex:
