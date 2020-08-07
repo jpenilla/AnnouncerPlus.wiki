@@ -1,5 +1,5 @@
 ### Where can these animations be used?
-These animations can be used in any Action Bars and Titles/Subtitles in the plugin. You can use multiple animations in one text to create unique messages for your players.
+These animations can be used in any Action Bars and Titles/Subtitles in the plugin. You can use multiple animations in one text to create unique messages for your players. You can test these animations with the ``/announcerplus parse`` command.
 
 ### How do these animations work?
 On each frame of the Text Animation, the animation tokens in the message will be replaced with the appropriate text. For example, if we include an animation such as ``{animate:flash:H:He:Hel:Hell:Hello:10}``, that animation token will be replaced with ``H``, then ``He``, ``Hel``, and etc.
@@ -37,7 +37,7 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
     * ``<gradient:white:{animate:pulse:#FF1A00:green}>|||||||||||||||||||||||||||``
 
 #### Scrolling Gradient
-* This animation can be used to give gradients an infinite scrolling effect. The value provided is the percent to increment the gradient forwards each tick. If no increment value is provided, 0.1 (10%) will be used. Acceptable increment values are 0.00-1.00, with 0.00 being not moving, and 1.00 being maximum speed (values close to 1.00 will probably be too fast to be useful)
+* This animation can be used to give gradients an infinite scrolling effect. The value provided is the percent to increment the gradient forwards each tick. If no increment value is provided, 0.1 (10%) will be used. Acceptable increment values are 0.00-1.00, with 0.00 being not moving, and 1.00 being maximum speed. (values close to 1.00 will probably be too fast to be useful)
 * Syntax/Usage: ``{animate:scroll:increment}`` (increment optional)
   * Meant for use inside of MiniMessage gradient tags as the phase, i.e. ``phase`` in ``<gradient:colors...:phase>``
   * Ex:
@@ -45,3 +45,17 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
     * ``<gradient:white:red:{animate:scroll:0.01}>|||||||||||||||||||||||||||||||||||||||||``
     * ``<gradient:red:yellow:{animate:scroll:0.05}>|||||||||||||||||||||||||||||||||||||||||``
       * ![result image scrolling gradient](https://i.ibb.co/gSLDGZM/gradient-scroll.gif)
+
+#### Scrolling Text
+* This animation will take a long text and scroll through it with a defined "window" size, which is the amount of characters showed from the text at a time. It also takes an optional ticks value for the animation speed, defaulting to 4.
+* Syntax/Usage: ``{animate:scrolltext:Text to scroll:windowSize:ticks}`` (ticks optional)
+  * Ex:
+    * ``<blue>-| <white>{animate:scrolltext:Hello there this is some very long text being displayed in a scrolling window!! =):20:2}</white> |-``
+      * ![result image scrolling text](https://i.ibb.co/sP63ZdF/scrolltext.gif)
+
+#### Typing Text
+* This animation will take text and type it out letter by letter. There is an optional ticks value which sets the delay between each letter, defaulting to 6.
+* Syntax/Usage: ``{animate:type:Text to type:ticks}`` (ticks optional)
+  * Ex:
+    * ``{animate:type:This is a test... typing...:6}``
+      * ![result image typing text](https://i.ibb.co/dDDbwmK/typing.gif)
