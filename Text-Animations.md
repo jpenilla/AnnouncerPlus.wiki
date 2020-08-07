@@ -15,6 +15,7 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
 * [Scrolling Gradient](#scrolling-gradient)
 * [Scrolling Text](#scrolling-text)
 * [Typing Text](#typing-text)
+* [Random Text Color](#random-text-color)
 
 ***
 
@@ -61,3 +62,15 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
   * Ex:
     * ``{animate:type:This is a test... typing...:6}``
       * ![result image typing text](https://i.ibb.co/dDDbwmK/typing.gif)
+
+#### Random Text Color
+* This animation will create a [Flashing Text](#flashing-text) or [Pulsing Text Color](#pulsing-text-color) animation with randomized colors. If tick speed is not provided it will default to 10.
+* Syntax/Usage: ``{animate:randomcolor:flash/pulse:ticks}`` (ticks optional)
+  * Ex:
+    * ``<{animate:randomcolor:pulse:20}>||||||||||||||||||||||||||||||||||||||||||||||||||||||||``
+      * ![result image random color pulse](https://i.ibb.co/s2NBQ0N/randompulse.gif)
+    * ``<{animate:randomcolor:flash:8}>||||||||||||||||||||||||||||||||||||||||||||||||||||||||``
+      * ![result image random color flash](https://i.ibb.co/f1QGnjm/randomflash.gif)
+  * Tip: add extra unused data to get more than one random color, i.e.
+    * ``<{animate:randomcolor:pulse:20}>|||||||||||||||||||||<{animate:randomcolor:pulse:20:useless}>||||||||||||||||||||``
+     * ![result image random 2 color pulse](https://i.ibb.co/mym66Ns/2randompulse.gif)
