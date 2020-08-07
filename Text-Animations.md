@@ -13,6 +13,8 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
 * [Flashing Text](#flashing-text)
 * [Pulsing Text Color](#pulsing-text-color)
 * [Scrolling Gradient](#scrolling-gradient)
+* [Scrolling Text](#scrolling-text)
+* [Typing Text](#typing-text)
 
 ***
 
