@@ -73,4 +73,4 @@ The animation token syntax is as follows: ``{animation:type:args...}``, where ``
       * ![result image random color flash](https://i.ibb.co/f1QGnjm/randomflash.gif)
   * Tip: add extra unused data to get more than one random color, i.e.
     * ``<{animate:randomcolor:pulse:20}>|||||||||||||||||||||<{animate:randomcolor:pulse:20:useless}>||||||||||||||||||||``
-     * ![result image random 2 color pulse](https://i.ibb.co/mym66Ns/2randompulse.gif)
+      * ![result image random 2 color pulse](https://i.ibb.co/mym66Ns/2randompulse.gif)
