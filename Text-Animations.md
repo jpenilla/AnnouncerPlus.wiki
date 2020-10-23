@@ -1,5 +1,5 @@
 ### Where can these animations be used?
-These animations can be used in any Action Bars and Titles/Subtitles in the plugin. You can use multiple animations in one text to create unique messages for your players. You can test these animations with the ``/announcerplus parse`` command.
+These animations can be used in any Boss/Action Bars and Titles/Subtitles in the plugin. You can use multiple animations in one text to create unique messages for your players. You can test these animations with the ``/announcerplus parse`` commands.
 
 ### How do these animations work?
 On each frame of the Text Animation, the animation tokens in the message will be replaced with the appropriate text. For example, if we include an animation such as ``{animate:flash:H:He:Hel:Hell:Hello:10}``, that animation token will be replaced with ``H``, then ``He``, ``Hel``, and etc.
