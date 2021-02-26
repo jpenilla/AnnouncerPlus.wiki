@@ -7,10 +7,10 @@
 
 |   Misc commands:                    | Required permissions:                           |  Description:                                   
 |:------------------------------------|:------------------------------------------------|------------------------------------------------|
-| /announcerplus help               | `announcerplus.command.help`                    | Use this command for help with Announcer Plus commands. Shows only help for commands user has permission for. |
-| /announcerplus‎‎ about              | `announcerplus.command.about`                   | Sends the current plugin version.               |
-| /announcerplus reload             | `announcerplus.command.reload`                  | Reloads all config files in the plugin.         |
-| /announcerplus list               | `announcerplus.command.list`                    | Lists the messages in a message config.         |
+| /announcerplus help               | `announcerplus.command.help`                    | Use this command for help with Announcer Plus commands. Shows only help for commands user has permission for. |
+| /announcerplus‎‎ about              | `announcerplus.command.about`                   | Sends the current plugin version.               |
+| /announcerplus reload             | `announcerplus.command.reload`                  | Reloads all config files in the plugin.         |
+| /announcerplus list               | `announcerplus.command.list`                    | Lists the messages in a message config.         |
 <br>
 <br>
 
