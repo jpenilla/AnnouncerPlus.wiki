@@ -27,7 +27,7 @@ For example to make no one get the demo messages while they are AFK give the def
 
 
 | Required permissions:                      |  Description:                              |
-|:------------------------------------------------|:------------------------------------------------|:------------------------------------------------|
+|:------------------------------------------------|:------------------------------------------------|
 | `announcerplus.messages.configname`             | Permission node based of your custom config file name that contains your custom messages, |
 | `announcerplus.messages.configname.afk`         | To assign quit messages to a player/group, use the announcerplus.quit.configname permissions. |
 <br>
@@ -36,7 +36,7 @@ For example to make no one get the demo messages while they are AFK give the def
 # Custom Join/Quit Messages permissions:
 
 | Required permissions:                       |  Description:                              |
-|:------------------------------------------------|:------------------------------------------------|:------------------------------------------------|
+|:------------------------------------------------|:------------------------------------------------|
 | `announcerplus.join.configname`                 | To assign join messages to a player/group, use the announcerplus.join.configname permissions.  |
 | `announcerplus.quit.configname`                 | To assign quit messages to a player/group, use the announcerplus.quit.configname permissions. |
 <br>
@@ -49,7 +49,7 @@ For example to make no one get the demo messages while they are AFK give the def
 
 
 |   Send commands:                | Required permissions:                       |  Description:   |                                
-|:------------------------------------|:------------------------------------------------|:------------------------------------------------|
+|:------------------------------------|:------------------------------------------------|:--------------------------------|
 | /announcerplus send               | `announcerplus.command.send.chat`               | Use this command to manually send a message to players. |
 | /announcerplus sendtoast          | `announcerplus.command.send.toast`              | Send toast message to player. |
 | /announcerplus sendtitle          | `announcerplus.command.send.title`              | Send title message to player. |
