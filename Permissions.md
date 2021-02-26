@@ -26,7 +26,7 @@ To stop a player from receiving broadcasts while AFK use the `announcerplus.mess
 For example to make no one get the demo messages while they are AFK give the default group the `announcerplus.messages.demo.afk` permission.
 
 
-| Required permissions:                      |  Description:                              | | 
+| Required permissions:                      |  Description:                              |
 |:------------------------------------------------|:------------------------------------------------|:------------------------------------------------|
 | `announcerplus.messages.configname`             | Permission node based of your custom config file name that contains your custom messages, |
 | `announcerplus.messages.configname.afk`         | To assign quit messages to a player/group, use the announcerplus.quit.configname permissions. |
@@ -35,7 +35,7 @@ For example to make no one get the demo messages while they are AFK give the def
 
 # Custom Join/Quit Messages permissions:
 
-| Required permissions:                       |  Description:                              |   | 
+| Required permissions:                       |  Description:                              |
 |:------------------------------------------------|:------------------------------------------------|:------------------------------------------------|
 | `announcerplus.join.configname`                 | To assign join messages to a player/group, use the announcerplus.join.configname permissions.  |
 | `announcerplus.quit.configname`                 | To assign quit messages to a player/group, use the announcerplus.quit.configname permissions. |
