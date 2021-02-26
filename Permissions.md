@@ -50,29 +50,29 @@ For example to make no one get the demo messages while they are AFK give the def
 
 |   Send commands:                | Required permissions:                       |  Description:   |                                
 |:------------------------------------|:------------------------------------------------|:------------------------------------------------|
-| /announcerplus send               | `announcerplus.command.send.chat`               | Use this command to manually send a message to players. |
-| /announcerplus sendtoast          | `announcerplus.command.send.toast`              | Send toast message to player. |
-| /announcerplus sendtitle          | `announcerplus.command.send.title`              | Send title message to player. |
-| /announcerplus sendactionbar      | `announcerplus.command.send.actionbar`          | Send actionbar message to player. |
-| /announcerplus sendbossbar        | `announcerplus.command.send.bossbar`            | Send bossbar message to player. |
+| /announcerplus send               | `announcerplus.command.send.chat`               | Use this command to manually send a message to players. |
+| /announcerplus sendtoast          | `announcerplus.command.send.toast`              | Send toast message to player. |
+| /announcerplus sendtitle          | `announcerplus.command.send.title`              | Send title message to player. |
+| /announcerplus sendactionbar      | `announcerplus.command.send.actionbar`          | Send actionbar message to player. |
+| /announcerplus sendbossbar        | `announcerplus.command.send.bossbar`            | Send bossbar message to player. |
 <br>
 
 
 |   Broadcast commands:           | Required permissions:                      |  Description:                              |
 |:------------------------------------|:------------------------------------------------|:------------------------------------------------|      
-| /announcerplus broadcast          | `announcerplus.command.broadcast.chat`          | Use this command to manually broadcast a message with the same parsing (placeholders, formatting, etc.) as in the configs.
-| /announcerplus broadcasttoast     | `announcerplus.command.broadcast.toast`         | Broadcast toast message everyone.
-| /announcerplus broadcasttitle     | `announcerplus.command.broadcast.title`         | Broadcast title message everyone.
-| /announcerplus broadcastactionbar | `announcerplus.command.broadcast.actionbar`     | Broadcast actionbar message to everyone.
-| /announcerplus broadcastbossbar   | `announcerplus.command.broadcast.bossbar`       | Broadcast bossbar message to everyone.
+| /announcerplus broadcast          | `announcerplus.command.broadcast.chat`          | Use this command to manually broadcast a message with the same parsing (placeholders, formatting, etc.) as in the configs.
+| /announcerplus broadcasttoast     | `announcerplus.command.broadcast.toast`         | Broadcast toast message everyone.
+| /announcerplus broadcasttitle     | `announcerplus.command.broadcast.title`         | Broadcast title message everyone.
+| /announcerplus broadcastactionbar | `announcerplus.command.broadcast.actionbar`     | Broadcast actionbar message to everyone.
+| /announcerplus broadcastbossbar   | `announcerplus.command.broadcast.bossbar`       | Broadcast bossbar message to everyone.
 <br>
 
 
 |   Parse commands:              | Required permissions:                       |  Description: 
 |:------------------------------------|:------------------------------------------------|:------------------------------------------------|                                  
-| /announcerplus parse              | `announcerplus.command.parse.chat`              | Use this command to test parsing a message. Running this command will send back the parsed message.
-| /announcerplus parsetoast        | `announcerplus.command.parse.toast`             | Use this command to test parsing a toast. Running this command will send back the parsed toast.
-| /announcerplus parsetitle        | `announcerplus.command.parse.title`             | Use this command to test parsing a title. Running this command will send back the parsed title.
-| /announcerplus parseactionbar     | `announcerplus.command.parse.actionbar`         | Use this command to test parsing a actionbar. Running this command will send back the parsed actionbar.
-| /announcerplus parsebossbar      | `announcerplus.command.parse.bossbar`           | Use this command to test parsing a bossbar. Running this command will send back the parsed bossbar.
-| /announcerplus parseanimation    | `announcerplus.command.parse.animation`         | Use this command to test parsing a text with animations. Running this command will display the animation as a title.
+| /announcerplus parse              | `announcerplus.command.parse.chat`              | Use this command to test parsing a message. Running this command will send back the parsed message.
+| /announcerplus parsetoast        | `announcerplus.command.parse.toast`             | Use this command to test parsing a toast. Running this command will send back the parsed toast.
+| /announcerplus parsetitle        | `announcerplus.command.parse.title`             | Use this command to test parsing a title. Running this command will send back the parsed title.
+| /announcerplus parseactionbar     | `announcerplus.command.parse.actionbar`         | Use this command to test parsing a actionbar. Running this command will send back the parsed actionbar.
+| /announcerplus parsebossbar      | `announcerplus.command.parse.bossbar`           | Use this command to test parsing a bossbar. Running this command will send back the parsed bossbar.
+| /announcerplus parseanimation    | `announcerplus.command.parse.animation`         | Use this command to test parsing a text with animations. Running this command will display the animation as a title.
