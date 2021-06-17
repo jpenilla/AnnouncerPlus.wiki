@@ -1,6 +1,4 @@
 ![Announcer Plus](https://i.imgur.com/C46OmJ6.png)
-# Permission and Commands:
-<br>
 
 # Basic Commands:
 * these are the basic commands to reload the plugin, getting help, printing plugin version and listing custom messsages in config files.
