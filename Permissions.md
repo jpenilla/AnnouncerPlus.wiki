@@ -18,8 +18,10 @@
 Join/Quit message permissions:
 To assign join/quit messages to a player/group use the `announcerplus.join.configname` and `announcerplus.quit.configname` permissions
 For example to assign the default included join/quit messages to everyone, give the default group the `announcerplus.join.default` and `announcerplus.quit.default` permissions.
+
 For random Join/Quit config selection, groups of join/quit configs may be created in `main.conf` and then assigned by the `announcerplus.raindomjoin.groupname` and `announcerplus.raindomquit.groupname` permissions. There is more detail in `main.conf` 
 * To set a player/group to receive broadcasts from a message config, use the `announcerplus.messages.configname` permission.
+
 For example to make everyone receive the demo messages, give the default group the `announcerplus.messages.demo` permission.
 To stop a player from receiving broadcasts while AFK use the `announcerplus.messages.configname.afk` permission.
 For example to make no one get the demo messages while they are AFK give the default group the `announcerplus.messages.demo.afk` permission.
