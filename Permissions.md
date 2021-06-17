@@ -1,7 +1,7 @@
 ![Announcer Plus](https://i.imgur.com/C46OmJ6.png)
 
 # Basic Commands:
-* these are the basic commands to reload the plugin, getting help, printing plugin version and listing custom messsages in config files.
+* basic commands to reload the plugin, get help or plugin version, or listing custom messages from the config files.
 * If your permission plugin supports wildcards you can use `announcerplus.command.*` to get access to all basic commands.
 
 |  Command:                    | Required permissions:                           |  Description:                                   
