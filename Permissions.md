@@ -60,7 +60,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 
 <details open><summary>(Click to Close)</summary>
 
-* If your permission plugin supports wildcards you can use `announcerplus.send.*` to give permission to the broadcast commands:
+* If your permission plugin supports wildcards you can use `announcerplus.send.*` to give permission to the broadcast commands usage.
 
 |   Send commands:                | Required permissions:                       |  Description:   |                                
 |:------------------------------------|:------------------------------------------------|:--------------------------------|
@@ -71,7 +71,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 | /announcerplus sendbossbar        | `announcerplus.command.send.bossbar`            | Send bossbar message to player. |
 <br>
 
-* If your permission plugin supports wildcards you can use `announcerplus.broadcast.*` to give permission to the broadcast commands:
+* If your permission plugin supports wildcards you can use `announcerplus.broadcast.*` to give permission to the broadcast commands usage.
 
 |   Broadcast commands:           | Required permissions:                      |  Description:                              |
 |:------------------------------------|:------------------------------------------------|:------------------------------------------------|      
@@ -82,7 +82,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 | /announcerplus broadcastbossbar   | `announcerplus.command.broadcast.bossbar`       | Broadcast bossbar message to everyone.
 <br>
 
-* If your permission plugin supports wildcards you can use `announcerplus.parse.*` to give permission to the broadcast commands:
+* If your permission plugin supports wildcards you can use `announcerplus.parse.*` to give permission to the broadcast commands usage.
 
 |   Parse commands:              | Required permissions:                       |  Description: 
 |:------------------------------------|:------------------------------------------------|:------------------------------------------------|                                  
