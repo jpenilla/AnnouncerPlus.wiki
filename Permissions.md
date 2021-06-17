@@ -1,7 +1,7 @@
 ![Announcer Plus](https://i.imgur.com/C46OmJ6.png)
 
 # Basic Commands:
-* basic commands to reload the plugin, get help or plugin version, or listing custom messages from the config files.
+* Basic commands to reload the plugin, get help or plugin version, or listing custom messages from the config files.
 * If your permission plugin supports wildcards you can use `announcerplus.command.*` permission to get access to these basic commands:
 
 |  Command:                    | Required permissions:                           |  Description:                                   
@@ -22,7 +22,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 * For random Join/Quit config selection, groups of join/quit configs may be created in `main.conf` and then assigned by the `announcerplus.raindomjoin.groupname` and `announcerplus.raindomquit.groupname` permissions. There is more detail in `main.conf` 
 * To set a player/group to receive broadcasts from a message config, use the `announcerplus.messages.configname` permission.
 
-For example to make everyone receive the demo messages, give the default group the `announcerplus.messages.demo` permission.
+> For example to make everyone receive the demo messages, give the default group the `announcerplus.messages.demo` permission.
 To stop a player from receiving broadcasts while AFK use the `announcerplus.messages.configname.afk` permission.
 For example to make no one get the demo messages while they are AFK give the default group the `announcerplus.messages.demo.afk` permission.
 
@@ -43,7 +43,7 @@ For example to make no one get the demo messages while they are AFK give the def
 <br>
 <br>
 
-# Send, Broadcast and Parse Commands:
+# Send, Broadcast, and Parse Commands:
 * use these commands to send Broadcasts, Messages, Titles, Action Bars, Boss Bars, and Toasts to worlds or players using commands.
 * if your permission plugin supports wildcards, you can set `announcerplus.command.send.*`, `announcerplus.command.broadcast.*` `announcerplus.command.broadcast.*` respectively to get permission to these categories of sub nodes.
 
