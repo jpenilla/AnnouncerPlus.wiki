@@ -13,7 +13,7 @@
 <br>
 <br>
 
-# Auto-messages
+# Auto-messages:
 * you can create your own automessage permission nodes based on config file names with custom messages you make
 Join/Quit message permissions:
 To assign join/quit messages to a player/group use the `announcerplus.join.configname` and `announcerplus.quit.configname` permissions
@@ -34,7 +34,7 @@ For example to make no one get the demo messages while they are AFK give the def
 <br>
 <br>
 
-# Custom Join/Quit Messages permissions:
+# Custom Join/Quit Messages:
 
 | Required permissions:                       |  Description:                              |
 |:------------------------------------------------|:------------------------------------------------|
