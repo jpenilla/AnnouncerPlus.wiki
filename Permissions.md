@@ -18,7 +18,7 @@
 </details>
 
 # Auto-messages:
-* Lists of Auto-messages can be created in the form of config files that are located in `/AnnouncerPlus/message-configs/`. 
+* List of auto-messages can be created in the form of config files. They are located in `/AnnouncerPlus/message-configs/`. 
 * Please create new configs based on included template config. The name of the config file will be the suffix of the auto-message permission.
 
 > **for example:** To make permission group receive auto-messages from `configname.conf`, give it `announcerplus.messages.configname` permission.
