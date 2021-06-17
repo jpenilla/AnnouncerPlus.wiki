@@ -2,7 +2,9 @@
 
 # Basic Commands:
 * Basic commands to reload the plugin, get help or plugin version, or listing custom messages from the config files.
-* If your permission plugin supports wildcards you can use `announcerplus.command.*` permission to get access to these basic commands:
+* If your permission plugin supports wildcards you can use `announcerplus.command.*` permission to give access to these basic commands:
+
+<details open><summary>(Click to Close)</summary>
 
 |  Command:                    | Required permissions:                           |  Description:                                   
 |:------------------------------------|:------------------------------------------------|------------------------------------------------|
@@ -13,13 +15,16 @@
 <br>
 <br>
 
+</details>
+
 # Auto-messages:
-* you can create your own auto-messages. Their permission suffix will change depends on config file name.
+* you can create your own auto-messages config files. The permission suffix name will change depends on the config file name.
 
-> For example: to make permission group receive the demo messages, give that group an `announcerplus.messages.demo` permission.
-To prevent group from receiving auto-messages while they AFK use the `announcerplus.messages.configname.afk` permission.
-For example to make no one get the demo messages while they are AFK give the default group the `announcerplus.messages.demo.afk` permission.
+> For example: to make permission group receive auto-messages from configname.conf, give it `announcerplus.messages.demo` permission.
+To prevent the group from receiving auto-messages while they are AFK, use `announcerplus.messages.configname.afk` permission.
+For example to make no one get the demo messages while they are AFK give the default group the `announcerplus.messages.configname.afk` permission.
 
+<details open><summary>(Click to Close)</summary>
 
 | Required permissions:                      |  Description:                              |
 |:------------------------------------------------|:------------------------------------------------|
@@ -27,6 +32,8 @@ For example to make no one get the demo messages while they are AFK give the def
 | `announcerplus.messages.configname.afk`         | To assign quit messages to a player/group, use the announcerplus.quit.configname permissions. |
 <br>
 <br>
+
+</details>
 
 # Custom Join/Quit Messages:
 
@@ -37,6 +44,8 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 * For random Join/Quit config selection, groups of join/quit configs may be created in `main.conf` and then assigned by the `announcerplus.raindomjoin.groupname` and `announcerplus.raindomquit.groupname` permissions. There is more detail in `main.conf` 
 * To set a player/group to receive broadcasts from a message config, use the `announcerplus.messages.configname` permission.
 
+<details open><summary>(Click to Close)</summary>
+
 | Required permissions:                       |  Description:                              |
 |:------------------------------------------------|:------------------------------------------------|
 | `announcerplus.join.configname`                 | To assign join messages to a player/group, use the announcerplus.join.configname permissions.  |
@@ -44,11 +53,13 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 <br>
 <br>
 
+</details>
+
 # Send, Broadcast, and Parse Commands:
 * use these commands to send Broadcasts, Messages, Titles, Action Bars, Boss Bars, and Toasts to worlds or players using commands. This is especially useful with use of other plugins or specific tasks.
 * if your permission plugin supports wildcards, you can set `announcerplus.command.send.*`, `announcerplus.command.broadcast.*` `announcerplus.command.broadcast.*` respectively to get permission to these categories of sub nodes.
 
-
+<details open><summary>(Click to Close)</summary>
 
 |   Send commands:                | Required permissions:                       |  Description:   |                                
 |:------------------------------------|:------------------------------------------------|:--------------------------------|
@@ -78,3 +89,5 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 | /announcerplus parseactionbar     | `announcerplus.command.parse.actionbar`         | Use this command to test parsing a actionbar. Running this command will send back the parsed actionbar.
 | /announcerplus parsebossbar      | `announcerplus.command.parse.bossbar`           | Use this command to test parsing a bossbar. Running this command will send back the parsed bossbar.
 | /announcerplus parseanimation    | `announcerplus.command.parse.animation`         | Use this command to test parsing a text with animations. Running this command will display the animation as a title.
+
+</details>
