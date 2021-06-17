@@ -6,6 +6,7 @@
 
 <details open><summary>(Click to Close)</summary>
 
+***
 |  Command:                    | Required permissions:                           |  Description:                                   
 |:------------------------------------|:------------------------------------------------|------------------------------------------------|
 | /announcerplus help               | `announcerplus.command.help`                    | Use this command for help with Announcer Plus commands. Shows only help for commands user has permission for. |
@@ -26,6 +27,7 @@ To prevent the group from receiving auto-messages while they are AFK, use `annou
 
 <details open><summary>(Click to Close)</summary>
 
+***
 | Required permissions:                      |  Description:                              |
 |:------------------------------------------------|:------------------------------------------------|
 | `announcerplus.messages.configname`             | Permission node based of your custom config file name that contains your custom messages, |
@@ -45,6 +47,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 
 <details open><summary>(Click to Close)</summary>
 
+***
 | Required permissions:                       |  Description:                              |
 |:------------------------------------------------|:------------------------------------------------|
 | `announcerplus.join.configname`                 | To assign join messages to a player/group, use the announcerplus.join.configname permissions.  |
@@ -60,6 +63,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 
 <details open><summary>(Click to Close)</summary>
 
+***
 * If your permission plugin supports wildcards you can use `announcerplus.send.*` to give permission to the broadcast commands usage.
 
 |   Send commands:                | Required permissions:                       |  Description:   |                                
