@@ -19,7 +19,7 @@
 
 # Auto-messages:
 * List of auto-messages can be created in the form of config files. They are located in `/AnnouncerPlus/message-configs/`. 
-* Please create new configs based on included template config. The name of the config file will be the suffix of the auto-message permission.
+* Please create new configs based on an included template. The name of the config file will be the suffix of the auto-message permission.
 
 > **for example:** To make permission group receive auto-messages from `configname.conf`, give it `announcerplus.messages.configname` permission.
 To prevent the group from receiving auto-messages while they are AFK, use `announcerplus.messages.configname.afk` permission.
