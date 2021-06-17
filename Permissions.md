@@ -2,7 +2,7 @@
 
 # Basic Commands:
 * basic commands to reload the plugin, get help or plugin version, or listing custom messages from the config files.
-* If your permission plugin supports wildcards you can use `announcerplus.command.*` to get access to all basic commands.
+* If your permission plugin supports wildcards you can use `announcerplus.command.*` permission to get access to these basic commands:
 
 |  Command:                    | Required permissions:                           |  Description:                                   
 |:------------------------------------|:------------------------------------------------|------------------------------------------------|
