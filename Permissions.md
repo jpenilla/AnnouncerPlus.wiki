@@ -6,7 +6,7 @@
 * these are the basic commands to reload the plugin, getting help, printing plugin version and listing custom messsages in config files.
 * If your permission plugin supports wildcards you can use `announcerplus.command.*` to get access to all basic commands.
 
-|   Misc commands:                    | Required permissions:                           |  Description:                                   
+|  Command:                    | Required permissions:                           |  Description:                                   
 |:------------------------------------|:------------------------------------------------|------------------------------------------------|
 | /announcerplus help               | `announcerplus.command.help`                    | Use this command for help with Announcer Plus commands. Shows only help for commands user has permission for. |
 | /announcerplus‎‎ about              | `announcerplus.command.about`                   | Sends the current plugin version.               |
