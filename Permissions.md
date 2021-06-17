@@ -20,7 +20,7 @@
 # Auto-messages:
 * you can create your own auto-messages config files. The permission suffix name will change depends on the config file name.
 
-> For example: to make permission group receive auto-messages from configname.conf, give it `announcerplus.messages.demo` permission.
+> For example: to make permission group receive auto-messages from configname.conf, give it `announcerplus.messages.configname` permission.
 To prevent the group from receiving auto-messages while they are AFK, use `announcerplus.messages.configname.afk` permission.
 For example to make no one get the demo messages while they are AFK give the default group the `announcerplus.messages.configname.afk` permission.
 
