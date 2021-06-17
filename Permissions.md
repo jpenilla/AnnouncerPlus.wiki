@@ -42,7 +42,6 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 > For example: to make a group receive and join/quit messages, give it `announcerplus.join.default` and `announcerplus.quit.default` permissions.
 
 * For random Join/Quit config selection, groups of join/quit configs may be created in `main.conf` and then assigned by the `announcerplus.raindomjoin.groupname` and `announcerplus.raindomquit.groupname` permissions. There is more detail in `main.conf` 
-* To set a player/group to receive broadcasts from a message config, use the `announcerplus.messages.configname` permission.
 
 <details open><summary>(Click to Close)</summary>
 
