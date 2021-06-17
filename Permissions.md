@@ -4,7 +4,7 @@
 
 # Basic Commands:
 * these are the basic commands to reload the plugin, getting help, printing plugin version and listing custom messsages in config files.
-* If your permission plugin supports wildcards you can use `announcerplus.command.*` to get access to all commands that start with `announcerplus.command.*`.
+* If your permission plugin supports wildcards you can use `announcerplus.command.*` to get access to all basic commands.
 
 |   Misc commands:                    | Required permissions:                           |  Description:                                   
 |:------------------------------------|:------------------------------------------------|------------------------------------------------|
