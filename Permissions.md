@@ -14,7 +14,7 @@
 <br>
 
 # Auto-messages:
-* you can create your own auto-message permission nodes based on config file names with custom messages you make
+* you can create your own auto-messages. Their permission suffix will change depends on config file name.
 Join/Quit message permissions:
 To assign join/quit messages to a player/group use the `announcerplus.join.configname` and `announcerplus.quit.configname` permissions
 > For example: to make a group receive and join/quit messages, give it `announcerplus.join.default` and `announcerplus.quit.default` permissions.
