@@ -60,6 +60,8 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 
 <details open><summary>(Click to Close)</summary>
 
+* If your permission plugin supports wildcards you can use `announcerplus.send.*` to give permission to the broadcast commands:
+
 |   Send commands:                | Required permissions:                       |  Description:   |                                
 |:------------------------------------|:------------------------------------------------|:--------------------------------|
 | /announcerplus send               | `announcerplus.command.send.chat`               | Use this command to manually send a message to players. |
@@ -69,6 +71,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 | /announcerplus sendbossbar        | `announcerplus.command.send.bossbar`            | Send bossbar message to player. |
 <br>
 
+* If your permission plugin supports wildcards you can use `announcerplus.broadcast.*` to give permission to the broadcast commands:
 
 |   Broadcast commands:           | Required permissions:                      |  Description:                              |
 |:------------------------------------|:------------------------------------------------|:------------------------------------------------|      
@@ -79,6 +82,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 | /announcerplus broadcastbossbar   | `announcerplus.command.broadcast.bossbar`       | Broadcast bossbar message to everyone.
 <br>
 
+* If your permission plugin supports wildcards you can use `announcerplus.parse.*` to give permission to the broadcast commands:
 
 |   Parse commands:              | Required permissions:                       |  Description: 
 |:------------------------------------|:------------------------------------------------|:------------------------------------------------|                                  
