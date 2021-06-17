@@ -45,7 +45,7 @@ To assign join/quit messages to a player/group use the `announcerplus.join.confi
 <br>
 
 # Send, Broadcast, and Parse Commands:
-* use these commands to send Broadcasts, Messages, Titles, Action Bars, Boss Bars, and Toasts to worlds or players using commands. This is especially useful with other plugins or specific tasks.
+* use these commands to send Broadcasts, Messages, Titles, Action Bars, Boss Bars, and Toasts to worlds or players using commands. This is especially useful with use of other plugins or specific tasks.
 * if your permission plugin supports wildcards, you can set `announcerplus.command.send.*`, `announcerplus.command.broadcast.*` `announcerplus.command.broadcast.*` respectively to get permission to these categories of sub nodes.
 
 
